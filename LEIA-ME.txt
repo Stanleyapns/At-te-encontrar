@@ -1,0 +1,17 @@
+ATÉ TE ENCONTRAR — Paulo & Tata
+Versão de prévia 3D 0.2
+
+PUBLICAÇÃO NO GITHUB PAGES
+1. Extraia o ZIP. Envie index.html, style.css, engine.js e game.js juntos para a mesma pasta do repositório.
+   Se o calendário já existe, crie presentes/dia05/ e coloque os arquivos nessa pasta.
+2. Em Settings > Pages, escolha Deploy from a branch, main e / (root), se ainda não houver Pages configurado.
+3. Abra https://SEU-USUARIO.github.io/SEU-REPOSITORIO/presentes/dia05/ (ajuste conforme o local escolhido).
+4. Para avaliar o final, selecione "Assistir à cena final · prévia" no menu. Não altera o checkpoint.
+
+CONTROLES: WASD ou setas; Shift para correr; E para interagir; Esc para pausa. No celular, use os botões na tela. Modo horizontal recomendado.
+
+O jogo usa JavaScript, geometria 3D procedural e WebGL, com renderização por Canvas 2D em perspectiva como alternativa. Não requer bibliotecas externas. Áudio sintetizado após interação. Checkpoints locais, quando localStorage está disponível.
+
+TESTES: código JS validado pelo Node. Teste no Chromium usando renderizador alternativo (WebGL bloqueado no ambiente), código carregado em página de teste, armazenamento simulado e passos de tempo controlados. Percurso completo, três puzzles (incluindo erros), final, menu de preview, pausa, checkpoint e layout mobile verificados. Não houve teste do WebGL em GPU real nem de Safari/iPhone físico. O acabamento atual é low-poly procedural, não a arte detalhada do storyboard.
+
+PRIVACIDADE: GitHub Pages público não protege o conteúdo. Não publique este jogo no repositório compartilhado com Tata antes do dia 5. A prévia do final é intencional para Paulo nesta versão de desenvolvimento.
