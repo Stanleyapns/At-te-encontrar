@@ -1,0 +1,22 @@
+ATÉ TE ENCONTRAR — Edição atmosférica 0.3 (prévia)
+Presente 05 — Paulo & Tata
+
+PUBLICAÇÃO
+1. Extraia o ZIP. Envie todos os arquivos e a pasta assets, preservando os nomes e a estrutura, para a pasta presentes/dia05 do repositório GitHub Pages.
+2. Abra o endereço publicado /presentes/dia05/ em Safari ou Chrome. Não use apenas o visualizador de arquivos do ChatGPT.
+3. Clique em Começar história ou Assistir à cena final · prévia. O áudio é habilitado após interação.
+4. No computador: WASD/setas, Shift para correr e E para interagir. No celular: controle direcional, correr e interagir. A orientação horizontal é recomendada.
+
+O QUE MUDOU
+- Ambientação 3D estilizada com árvores irregulares, ruínas, cemitério, lanternas, carroça, chuva, névoa e iluminação local no WebGL.
+- Ciclo de movimento com flexão de pernas, elevação de pés, oscilação corporal, transição para corrida e rotação suave.
+- Áudio original sintetizado: floresta, perseguição, passos e trilha do final. Sem bibliotecas de terceiros.
+- Final de 48 s como sequência de ilustrações do storyboard anterior, animadas por câmera, dissoluções e partículas de luz. Não é uma animação esquelética 3D dos personagens.
+- Mantidos os três puzzles, checkpoints, toque e modo de prévia do final.
+
+LIMITAÇÕES E TESTES
+O navegador de teste bloqueou WebGL. O Canvas alternativo foi usado para verificar carregamento, progressão dos três puzzles, entrada na cena final e layout de 390 px, sem erros JavaScript observados nesses testes. Para o teste local os recursos foram incorporados à página e o armazenamento foi simulado; o GitHub Pages e o Safari em um iPhone físico não foram testados. A performance pode variar. Esta ainda não é a edição final do presente.
+
+O repositório estático não mantém segredos; publique somente para teste, e remova o botão de prévia antes da entrega. Não inclua dados pessoais, fotos íntimas ou códigos de presentes no repositório público.
+
+CORREÇÃO iOS: precisões explícitas e iguais de uniforms/varyings nos shaders. Se o WebGL falhar ao inicializar, usa Canvas em um novo elemento. Atualize index.html, engine.js e game.js juntos; as URLs versionadas evitam cache antigo.
